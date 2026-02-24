@@ -31,7 +31,7 @@ let falso = false
 
 let esmayor = true
 
-//concatenacion
+//concatenacion une textos o variables en un solo string
 let nombre1 = "camila andera"
 let nombre2 = "osorio ramos"
 let edad = 32
@@ -41,7 +41,7 @@ console.log("hola me llamo " + nombre1 + " " + nombre2 + " " + "y tengo" + " " +
 
 
 
-//operadores matematicos
+//operadores matematicos son para realizar operaciones aritmeticas
 let a = 1
 let b = 2
 
@@ -55,3 +55,34 @@ console.log(a * b);
 console.log(a / b);
 //modulo
 console.log(a % b);
+
+
+
+let pepito = document.getElementById("pepito");
+
+
+
+pepito.addEventListener("mouseover", function(){
+    pepito.style.color = "green";
+});
+
+let nota = 7;
+
+if (nota >= 4){
+
+console.log("aprobado")
+}else {
+    console.log("repitio !!!");
+}
+
+
+function saludar(nombre2) {
+    console.log(" hola " + nombre2)
+}
+
+saludar("Mateo")
+saludar("thommas")
+saludar("jeol")
+saludar("florcita")
+
+
